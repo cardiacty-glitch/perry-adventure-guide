@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perry Adventure Guide | Youth &amp; Family Outdoor Adventures</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>🏔️ Utah's Premier Youth &amp; Family Adventure Guide</span>
+      <div class="top-bar-right">
+        <span>📍 Utah &amp; Surrounding Areas</span>
+        <a href="tel:+18011234567" class="top-phone">📞 801-123-4567</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+
+      <!-- SVG LOGO -->
+      <a href="#home" class="logo-link">
+        <svg class="logo-svg" viewBox="0 0 220 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Perry Adventure Guide">
+          <!-- Mountains -->
+          <polygon points="18,44 34,16 50,44" fill="#e87722"/>
+          <polygon points="36,44 56,10 76,44" fill="#1a5c2a"/>
+          <polygon points="62,44 76,22 90,44" fill="#e87722" opacity="0.7"/>
+          <!-- Sun -->
+          <circle cx="58" cy="12" r="5" fill="#f5c842"/>
+          <!-- Sun rays -->
+          <line x1="58" y1="4" x2="58" y2="2" stroke="#f5c842" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="64" y1="6" x2="66" y2="4" stroke="#f5c842" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="66" y1="12" x2="68" y2="12" stroke="#f5c842" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="64" y1="18" x2="66" y2="20" stroke="#f5c842" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="52" y1="6" x2="50" y2="4" stroke="#f5c842" stroke-width="1.5" stroke-linecap="round"/>
+          <!-- Ground line -->
+          <line x1="10" y1="44" x2="92" y2="44" stroke="#1a5c2a" stroke-width="2"/>
+          <!-- Company name -->
+          <text x="100" y="26" font-family="Oswald, sans-serif" font-size="17" font-weight="700" fill="#1a5c2a" letter-spacing="1">PERRY</text>
+          <text x="100" y="40" font-family="Oswald, sans-serif" font-size="10" font-weight="400" fill="#e87722" letter-spacing="3">ADVENTURE GUIDE</text>
+        </svg>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#activities">Activities</a>
+        <a href="#seasons">By Season</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#book" class="btn-book">Book a Trip</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#activities">Activities</a>
+      <a href="#seasons">By Season</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#book" class="btn-book mobile-book">Book a Trip</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <span class="hero-badge">⭐ Rated #1 Youth Adventure Guide — Utah</span>
+      <h1>Real Adventures.<br/>Real Kids.<br/><span class="hero-accent">Real Memories.</span></h1>
+      <p class="hero-sub">Guided outdoor adventures designed for youth and families. Whitewater rafting, hiking, rock climbing, and more — all led by experienced, certified guides who make safety fun.</p>
+      <div class="hero-btns">
+        <a href="#book" class="btn-primary">Book a Trip</a>
+        <a href="#activities" class="btn-ghost">Explore Activities</a>
+      </div>
+      <div class="hero-trust">
+        <div class="htrust"><strong>500+</strong><span>Trips Guided</span></div>
+        <div class="htrust-divider"></div>
+        <div class="htrust"><strong>All Ages</strong><span>6 &amp; Up Welcome</span></div>
+        <div class="htrust-divider"></div>
+        <div class="htrust"><strong>Certified</strong><span>Safety First Guides</span></div>
+        <div class="htrust-divider"></div>
+        <div class="htrust"><strong>4.9★</strong><span>Google Rating</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PERRY -->
+  <section class="why-us">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-icon">🧭</div>
+          <h3>Expert-Led Guides</h3>
+          <p>Every trip is led by certified, background-checked outdoor professionals with years of experience guiding youth safely through Utah's wildest terrain.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🦺</div>
+          <h3>Safety is Everything</h3>
+          <p>We carry full safety gear on every trip. Our guides are Wilderness First Responder certified, and every activity is age and skill-level appropriate.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🏕️</div>
+          <h3>Year-Round Adventures</h3>
+          <p>From summer rafting to winter snowshoeing — we run trips in every season. There's never a bad time to get outside with Perry Adventure Guide.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">👧</div>
+          <h3>Built for Kids</h3>
+          <p>Our trips are designed with young adventurers in mind. Pacing, instruction, and activities are tailored to make every kid feel confident and capable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED ACTIVITIES -->
+  <section class="activities" id="activities">
+    <div class="container">
+      <p class="eyebrow">What We Offer</p>
+      <h2 class="section-title">Adventure Awaits Around Every Corner</h2>
+      <div class="act-grid">
+
+        <div class="act-card" style="--bg:url('https://images.pexels.com/photos/31798407/pexels-photo-31798407.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="act-overlay">
+            <span class="act-season summer">Summer</span>
+            <h3>Whitewater Rafting</h3>
+            <p>Tackle the rapids on Utah's most thrilling rivers. Beginner to advanced routes available for all ages 7+.</p>
+            <div class="act-meta"><span>⏱ Half or Full Day</span><span>👥 Ages 7+</span></div>
+            <a href="#book" class="act-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="act-card" style="--bg:url('https://images.pexels.com/photos/1574216/pexels-photo-1574216.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="act-overlay">
+            <span class="act-season spring">Spring / Summer</span>
+            <h3>Rock Climbing</h3>
+            <p>Learn to climb real rock with certified instructors. Top-rope and bouldering options for beginners and experienced climbers alike.</p>
+            <div class="act-meta"><span>⏱ Half Day</span><span>👥 Ages 8+</span></div>
+            <a href="#book" class="act-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="act-card" style="--bg:url('https://images.pexels.com/photos/19131422/pexels-photo-19131422.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="act-overlay">
+            <span class="act-season summer">Summer</span>
+            <h3>Kayaking &amp; Canoeing</h3>
+            <p>Paddle across scenic lakes and calm rivers. Perfect introduction for kids who want to explore Utah's waterways.</p>
+            <div class="act-meta"><span>⏱ Half or Full Day</span><span>👥 Ages 6+</span></div>
+            <a href="#book" class="act-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="act-card" style="--bg:url('https://images.pexels.com/photos/30171560/pexels-photo-30171560.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="act-overlay">
+            <span class="act-season fall">Spring / Fall</span>
+            <h3>Horseback Riding</h3>
+            <p>Guided trail rides through stunning canyon and mountain terrain. A bucket-list experience for kids of all riding levels.</p>
+            <div class="act-meta"><span>⏱ 2 Hours</span><span>👥 Ages 7+</span></div>
+            <a href="#book" class="act-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="act-card" style="--bg:url('https://images.pexels.com/photos/6699199/pexels-photo-6699199.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="act-overlay">
+            <span class="act-season winter">Winter</span>
+            <h3>Ski &amp; Snowboard Guiding</h3>
+            <p>Explore Utah's legendary powder with guides who know every run. Instruction available for first-timers through advanced riders.</p>
+            <div class="act-meta"><span>⏱ Full Day</span><span>👥 Ages 6+</span></div>
+            <a href="#book" class="act-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="act-card" style="--bg:url('https://images.pexels.com/photos/803226/pexels-photo-803226.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="act-overlay">
+            <span class="act-season summer">Summer / Fall</span>
+            <h3>Overnight Camping</h3>
+            <p>Multi-day backcountry camping trips where kids learn survival skills, navigation, campfire cooking, and Leave No Trace principles.</p>
+            <div class="act-meta"><span>⏱ 2–5 Days</span><span>👥 Ages 10+</span></div>
+            <a href="#book" class="act-btn">Book Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASONAL ACTIVITIES -->
+  <section class="seasons" id="seasons">
+    <div class="container">
+      <p class="eyebrow">Plan Your Trip</p>
+      <h2 class="section-title">Adventures for Every Season</h2>
+
+      <div class="season-tabs">
+        <button class="stab active" data-season="winter">❄️ Winter</button>
+        <button class="stab" data-season="spring">🌸 Spring</button>
+        <button class="stab" data-season="summer">☀️ Summer</button>
+        <button class="stab" data-season="fall">🍂 Fall</button>
+      </div>
+
+      <!-- WINTER -->
+      <div class="season-panel active" id="season-winter">
+        <div class="season-hero" style="background-image:url('https://images.pexels.com/photos/5923340/pexels-photo-5923340.jpeg?auto=compress&cs=tinysrgb&w=1200')">
+          <div class="season-hero-overlay">
+            <h3>Winter Adventures</h3>
+            <p>Utah's winters are legendary — and Perry Adventure Guide turns the cold into the biggest adventure of the year.</p>
+          </div>
+        </div>
+        <div class="season-acts">
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/6699199/pexels-photo-6699199.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <span class="sact-tag">Most Popular</span>
+              <h4>Ski &amp; Snowboard Guiding</h4>
+              <p>Private and group guided ski tours on Utah's best slopes. Perfect for beginners through advanced.</p>
+              <div class="sact-details">
+                <span>⏱ Full Day</span><span>👥 Ages 6+</span><span>💰 From $89/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/944436/pexels-photo-944436.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Snowshoeing</h4>
+              <p>Strap on snowshoes and explore backcountry trails blanketed in fresh powder. Great for all fitness levels.</p>
+              <div class="sact-details">
+                <span>⏱ Half Day</span><span>👥 Ages 6+</span><span>💰 From $55/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/15193338/pexels-photo-15193338.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Winter Hiking</h4>
+              <p>Guided winter hikes on scenic trails where fresh snow transforms familiar landscapes into something magical.</p>
+              <div class="sact-details">
+                <span>⏱ Half Day</span><span>👥 Ages 8+</span><span>💰 From $45/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/28304713/pexels-photo-28304713.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Ice Fishing</h4>
+              <p>Bundle up and reel in trout on frozen Utah lakes. Gear provided. A unique winter memory kids won't forget.</p>
+              <div class="sact-details">
+                <span>⏱ Half or Full Day</span><span>👥 Ages 6+</span><span>💰 From $65/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPRING -->
+      <div class="season-panel" id="season-spring">
+        <div class="season-hero" style="background-image:url('https://images.pexels.com/photos/17751978/pexels-photo-17751978.jpeg?auto=compress&cs=tinysrgb&w=1200')">
+          <div class="season-hero-overlay">
+            <h3>Spring Adventures</h3>
+            <p>As the snow melts and wildflowers bloom, spring opens up some of Utah's most breathtaking outdoor experiences.</p>
+          </div>
+        </div>
+        <div class="season-acts">
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/1574216/pexels-photo-1574216.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <span class="sact-tag">Kids Favorite</span>
+              <h4>Rock Climbing</h4>
+              <p>Warm spring temps make ideal climbing conditions. Learn the basics or push your limits on stunning Utah rock faces.</p>
+              <div class="sact-details">
+                <span>⏱ Half Day</span><span>👥 Ages 8+</span><span>💰 From $75/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/1729927/pexels-photo-1729927.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Climbing Wall &amp; Bouldering</h4>
+              <p>A great introduction for younger kids. Guided bouldering sessions build confidence and strength in a fun, supportive environment.</p>
+              <div class="sact-details">
+                <span>⏱ 2 Hours</span><span>👥 Ages 6+</span><span>💰 From $45/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/6540723/pexels-photo-6540723.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Archery</h4>
+              <p>Learn proper form and technique from our certified archery instructors. Beginner-friendly and great for youth groups and scouts.</p>
+              <div class="sact-details">
+                <span>⏱ 2 Hours</span><span>👥 Ages 7+</span><span>💰 From $40/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/7615952/pexels-photo-7615952.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Fly Fishing Introduction</h4>
+              <p>Learn the art of fly fishing on spring-fed streams and rivers. All gear provided, no experience needed.</p>
+              <div class="sact-details">
+                <span>⏱ Half Day</span><span>👥 Ages 8+</span><span>💰 From $69/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUMMER -->
+      <div class="season-panel" id="season-summer">
+        <div class="season-hero" style="background-image:url('https://images.pexels.com/photos/13735348/pexels-photo-13735348.jpeg?auto=compress&cs=tinysrgb&w=1200')">
+          <div class="season-hero-overlay">
+            <h3>Summer Adventures</h3>
+            <p>Summer is peak season at Perry Adventure Guide. Water, mountains, and endless sunshine — the best time of year to get outside.</p>
+          </div>
+        </div>
+        <div class="season-acts">
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/31798407/pexels-photo-31798407.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <span class="sact-tag">Most Popular</span>
+              <h4>Whitewater Rafting</h4>
+              <p>The ultimate summer adventure. Guided rafting trips on Utah's best rivers — half day and full day options for ages 7+.</p>
+              <div class="sact-details">
+                <span>⏱ Half or Full Day</span><span>👥 Ages 7+</span><span>💰 From $79/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/19131422/pexels-photo-19131422.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Kayaking &amp; Canoeing</h4>
+              <p>Explore calm rivers and lakes by kayak or canoe. Instruction provided. Great for families with younger kids ages 6+.</p>
+              <div class="sact-details">
+                <span>⏱ Half or Full Day</span><span>👥 Ages 6+</span><span>💰 From $59/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/803226/pexels-photo-803226.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Overnight Camping</h4>
+              <p>Multi-day backcountry adventures where kids earn real outdoor skills — fire building, navigation, Leave No Trace, and more.</p>
+              <div class="sact-details">
+                <span>⏱ 2–5 Days</span><span>👥 Ages 10+</span><span>💰 From $199/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/30171560/pexels-photo-30171560.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Horseback Riding</h4>
+              <p>Guided canyon trail rides through some of Utah's most scenic landscapes. All skill levels welcome.</p>
+              <div class="sact-details">
+                <span>⏱ 2 Hours</span><span>👥 Ages 7+</span><span>💰 From $65/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FALL -->
+      <div class="season-panel" id="season-fall">
+        <div class="season-hero" style="background-image:url('https://images.pexels.com/photos/34186812/pexels-photo-34186812.jpeg?auto=compress&cs=tinysrgb&w=1200')">
+          <div class="season-hero-overlay">
+            <h3>Fall Adventures</h3>
+            <p>Fall colors turn Utah into a masterpiece. Cool temps, golden leaves, and quieter trails make autumn our most scenic season.</p>
+          </div>
+        </div>
+        <div class="season-acts">
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/34186812/pexels-photo-34186812.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <span class="sact-tag">Fall Special</span>
+              <h4>Fall Foliage Hiking</h4>
+              <p>Guided hikes through Utah's most stunning fall color corridors. Half and full day options for all fitness levels.</p>
+              <div class="sact-details">
+                <span>⏱ Half or Full Day</span><span>👥 Ages 6+</span><span>💰 From $45/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/30171560/pexels-photo-30171560.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Fall Horseback Riding</h4>
+              <p>The most scenic time of year for trail rides. Brilliant fall colors backdrop every step of our guided horseback tours.</p>
+              <div class="sact-details">
+                <span>⏱ 2 Hours</span><span>👥 Ages 7+</span><span>💰 From $65/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/6540723/pexels-photo-6540723.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Archery &amp; Outdoor Skills</h4>
+              <p>Fall is a perfect time for kids to hone archery skills and outdoor fundamentals. Great for youth groups and scouting organizations.</p>
+              <div class="sact-details">
+                <span>⏱ 2–3 Hours</span><span>👥 Ages 7+</span><span>💰 From $40/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+          <div class="sact-card">
+            <div class="sact-img" style="background-image:url('https://images.pexels.com/photos/12100645/pexels-photo-12100645.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+            <div class="sact-body">
+              <h4>Fall Camping Expeditions</h4>
+              <p>Crisp nights, clear skies, and vibrant colors. Fall camping trips offer a more peaceful experience than the busy summer season.</p>
+              <div class="sact-details">
+                <span>⏱ 2–3 Days</span><span>👥 Ages 10+</span><span>💰 From $179/person</span>
+              </div>
+              <a href="#book" class="sact-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <p class="eyebrow">Life at Perry Adventure Guide</p>
+      <h2 class="section-title">See It to Believe It</h2>
+      <div class="gallery-grid">
+        <!-- ROW 1 -->
+        <div class="gal-item span2" style="background-image:url('https://images.pexels.com/photos/31798407/pexels-photo-31798407.jpeg?auto=compress&cs=tinysrgb&w=1200')">
+          <div class="gal-label">Youth Whitewater Rafting</div>
+        </div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/13735348/pexels-photo-13735348.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="gal-label">Kids River Day</div>
+        </div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/1729927/pexels-photo-1729927.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="gal-label">Young Climber</div>
+        </div>
+        <!-- ROW 2 -->
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/17751978/pexels-photo-17751978.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="gal-label">Kids on the Trail</div>
+        </div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/1574216/pexels-photo-1574216.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="gal-label">Rock Climbing</div>
+        </div>
+        <div class="gal-item span2" style="background-image:url('https://images.pexels.com/photos/19131422/pexels-photo-19131422.jpeg?auto=compress&cs=tinysrgb&w=1200')">
+          <div class="gal-label">Group Kayaking</div>
+        </div>
+        <!-- ROW 3 -->
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/6699199/pexels-photo-6699199.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="gal-label">Winter Ski Tour</div>
+        </div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/30171560/pexels-photo-30171560.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="gal-label">Canyon Trail Ride</div>
+        </div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/803226/pexels-photo-803226.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="gal-label">Summit Camp</div>
+        </div>
+        <div class="gal-item" style="background-image:url('https://images.pexels.com/photos/34186812/pexels-photo-34186812.jpeg?auto=compress&cs=tinysrgb&w=800')">
+          <div class="gal-label">Fall Colors Hike</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-img-col">
+        <div class="about-img-main" style="background-image:url('https://images.pexels.com/photos/12100645/pexels-photo-12100645.jpeg?auto=compress&cs=tinysrgb&w=800')"></div>
+        <div class="about-img-sm" style="background-image:url('https://images.pexels.com/photos/31758766/pexels-photo-31758766.jpeg?auto=compress&cs=tinysrgb&w=600')"></div>
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">Our Story</p>
+        <h2>We Believe Every Kid Deserves a Great Outdoor Adventure</h2>
+        <p>Perry Adventure Guide was founded on a simple belief: the outdoors changes kids. A day on the river, a summit reached, a first campfire — these experiences build confidence, resilience, and a lifelong love of nature.</p>
+        <p>Our guides are not just outdoor professionals — they're mentors. Every trip is designed to challenge young adventurers in a safe, supportive environment where the biggest reward isn't a trophy, it's a story they'll tell for years.</p>
+        <p>Based in Utah, we operate year-round across some of the most stunning terrain in the American West. Whether your child is a first-timer or a seasoned junior explorer, Perry Adventure Guide has an adventure built just for them.</p>
+        <div class="about-stats">
+          <div class="astat"><span>500+</span><p>Guided Trips</p></div>
+          <div class="astat"><span>10+</span><p>Activities Offered</p></div>
+          <div class="astat"><span>4 Seasons</span><p>Year-Round</p></div>
+          <div class="astat"><span>WFR</span><p>Certified Guides</p></div>
+        </div>
+        <a href="#book" class="btn-primary">Start Your Adventure</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <p class="eyebrow">What Families Are Saying</p>
+      <h2 class="section-title">Google Reviews</h2>
+      <div class="review-header-row">
+        <div class="google-score">
+          <svg width="28" height="28" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/><path fill="none" d="M0 0h48v48H0z"/></svg>
+          <div>
+            <span class="gscore-num">4.9</span>
+            <div class="gscore-stars">★★★★★</div>
+            <p>Based on 80+ Reviews</p>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-grid">
+
+        <div class="review-card">
+          <div class="rev-top">
+            <div class="rev-avatar" style="background:#4285F4">SM</div>
+            <div>
+              <strong>Sarah M.</strong>
+              <div class="rev-stars">★★★★★</div>
+            </div>
+            <span class="rev-google">
+              <svg width="16" height="16" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </span>
+          </div>
+          <p>"My two kids — ages 8 and 11 — did the whitewater rafting trip and absolutely LOVED it. The guides were so patient and kept everyone laughing the whole time. My 8-year-old already asked if we can go again next summer. 10/10 recommend!"</p>
+          <span class="rev-date">June 2024</span>
+        </div>
+
+        <div class="review-card">
+          <div class="rev-top">
+            <div class="rev-avatar" style="background:#34A853">TJ</div>
+            <div>
+              <strong>Tom &amp; Jessica R.</strong>
+              <div class="rev-stars">★★★★★</div>
+            </div>
+            <span class="rev-google">
+              <svg width="16" height="16" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </span>
+          </div>
+          <p>"We booked the horseback riding canyon tour for our family of five — kids ages 6, 9, and 14. Perry Adventure Guide handled everything, including our nervous 6-year-old who had never been on a horse. She was smiling ear to ear the whole time!"</p>
+          <span class="rev-date">August 2024</span>
+        </div>
+
+        <div class="review-card">
+          <div class="rev-top">
+            <div class="rev-avatar" style="background:#FBBC05">DK</div>
+            <div>
+              <strong>David K.</strong>
+              <div class="rev-stars">★★★★★</div>
+            </div>
+            <span class="rev-google">
+              <svg width="16" height="16" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </span>
+          </div>
+          <p>"I brought my Boy Scout troop of 12 kids for the rock climbing experience and it exceeded every expectation. The guides gave perfect instruction to every skill level. Several kids who were scared of heights pushed themselves further than they ever thought possible."</p>
+          <span class="rev-date">May 2024</span>
+        </div>
+
+        <div class="review-card">
+          <div class="rev-top">
+            <div class="rev-avatar" style="background:#EA4335">JW</div>
+            <div>
+              <strong>Jennifer W.</strong>
+              <div class="rev-stars">★★★★★</div>
+            </div>
+            <span class="rev-google">
+              <svg width="16" height="16" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </span>
+          </div>
+          <p>"Our daughter did the summer kayaking program and came home glowing. The guides kept everything age-appropriate and safe while still making it genuinely exciting. She's been talking about it non-stop for two weeks. We're already booking the fall camping trip!"</p>
+          <span class="rev-date">July 2024</span>
+        </div>
+
+        <div class="review-card">
+          <div class="rev-top">
+            <div class="rev-avatar" style="background:#1a5c2a">MS</div>
+            <div>
+              <strong>Mark S.</strong>
+              <div class="rev-stars">★★★★★</div>
+            </div>
+            <span class="rev-google">
+              <svg width="16" height="16" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </span>
+          </div>
+          <p>"Best winter ski guide experience I've found in Utah. Took my 10 and 12 year olds for a full day ski tour and they had the absolute time of their lives. The guide knew exactly how to push them just enough without overwhelming them. Worth every penny."</p>
+          <span class="rev-date">February 2024</span>
+        </div>
+
+        <div class="review-card">
+          <div class="rev-top">
+            <div class="rev-avatar" style="background:#e87722">AL</div>
+            <div>
+              <strong>Amanda L.</strong>
+              <div class="rev-stars">★★★★★</div>
+            </div>
+            <span class="rev-google">
+              <svg width="16" height="16" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.18 1.48-4.97 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            </span>
+          </div>
+          <p>"Booked the 3-day overnight camping expedition for my 12-year-old son. He came back a completely different kid — more confident, more independent, and talking about how he wants to be an outdoor guide someday. Perry Adventure Guide is the real deal."</p>
+          <span class="rev-date">September 2024</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK / CONTACT -->
+  <section class="book-section" id="book">
+    <div class="container book-grid">
+      <div class="book-text">
+        <p class="eyebrow" style="color:var(--orange)">Ready to Adventure?</p>
+        <h2>Book Your<br/>Trip Today</h2>
+        <p>Fill out the form and we'll reach out within 24 hours to confirm your booking, answer questions, and set up the adventure of a lifetime for your kid.</p>
+        <div class="book-contact-info">
+          <div class="bci"><span>📞</span><a href="tel:+18011234567">801-123-4567</a></div>
+          <div class="bci"><span>✉️</span><a href="mailto:info@perryadventureguide.com">info@perryadventureguide.com</a></div>
+          <div class="bci"><span>📍</span><span>Utah &amp; Surrounding Areas</span></div>
+          <div class="bci"><span>🕐</span><span>Mon–Sat: 8am – 6pm MST</span></div>
+        </div>
+        <div class="book-social">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="book-form-wrap" id="contact">
+        <h3>Request a Booking</h3>
+        <form id="bookingForm" class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Parent / Guardian Name</label>
+              <input type="text" placeholder="Full name" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="801-000-0000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="email@example.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Number of Kids</label>
+              <select required>
+                <option value="" disabled selected>Select...</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Age Range</label>
+              <select>
+                <option value="" disabled selected>Select...</option>
+                <option>6–8 years</option><option>9–12 years</option>
+                <option>13–17 years</option><option>Mixed ages</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Activity Interested In</label>
+            <select required>
+              <option value="" disabled selected>Choose an activity...</option>
+              <optgroup label="Summer">
+                <option>Whitewater Rafting</option>
+                <option>Kayaking &amp; Canoeing</option>
+                <option>Overnight Camping</option>
+                <option>Horseback Riding</option>
+              </optgroup>
+              <optgroup label="Winter">
+                <option>Ski &amp; Snowboard Guiding</option>
+                <option>Snowshoeing</option>
+                <option>Ice Fishing</option>
+                <option>Winter Hiking</option>
+              </optgroup>
+              <optgroup label="Spring / Fall">
+                <option>Rock Climbing</option>
+                <option>Archery</option>
+                <option>Fall Foliage Hiking</option>
+                <option>Fly Fishing Introduction</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Preferred Date(s)</label>
+            <input type="text" placeholder="e.g. July 15–16, or flexible" />
+          </div>
+          <div class="form-group">
+            <label>Questions or Notes</label>
+            <textarea rows="3" placeholder="Any questions, special needs, or group details..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-w">Request My Trip</button>
+          <p class="form-note">We'll respond within 24 hours. No payment required to inquire.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="logo-svg footer-logo-svg" viewBox="0 0 220 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="18,44 34,16 50,44" fill="#e87722"/>
+          <polygon points="36,44 56,10 76,44" fill="#4a9e5c"/>
+          <polygon points="62,44 76,22 90,44" fill="#e87722" opacity="0.7"/>
+          <circle cx="58" cy="12" r="5" fill="#f5c842"/>
+          <line x1="10" y1="44" x2="92" y2="44" stroke="#4a9e5c" stroke-width="2"/>
+          <text x="100" y="26" font-family="Oswald, sans-serif" font-size="17" font-weight="700" fill="#ffffff" letter-spacing="1">PERRY</text>
+          <text x="100" y="40" font-family="Oswald, sans-serif" font-size="10" font-weight="400" fill="#e87722" letter-spacing="3">ADVENTURE GUIDE</text>
+        </svg>
+        <p>Utah's premier youth &amp; family outdoor adventure guide. Year-round trips for kids ages 6 and up.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Activities</h4>
+        <a href="#activities">Whitewater Rafting</a>
+        <a href="#activities">Rock Climbing</a>
+        <a href="#activities">Kayaking</a>
+        <a href="#activities">Horseback Riding</a>
+        <a href="#activities">Skiing &amp; Snowboarding</a>
+        <a href="#activities">Camping</a>
+      </div>
+      <div class="footer-col">
+        <h4>By Season</h4>
+        <a href="#seasons">❄️ Winter</a>
+        <a href="#seasons">🌸 Spring</a>
+        <a href="#seasons">☀️ Summer</a>
+        <a href="#seasons">🍂 Fall</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📞 <a href="tel:+18011234567">801-123-4567</a></p>
+        <p>✉️ <a href="mailto:info@perryadventureguide.com">info@perryadventureguide.com</a></p>
+        <p>📍 Utah &amp; Surrounding Areas</p>
+        <p>🕐 Mon–Sat: 8am – 6pm</p>
+        <div class="footer-social">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2024 Perry Adventure Guide. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
